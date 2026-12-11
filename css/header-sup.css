@@ -1,0 +1,108 @@
+.header-sup {
+      position: sticky;
+      z-index: 150;
+      background-color: #ffffff;
+    top: 0;
+  width: 500px;
+  height: 200px;
+  margin: 0 auto;
+  .header-sup-top {
+    margin-top: 10px;
+    width: 500px;
+    height: 80px;
+
+    .swiper {
+      border-radius: 8px;
+      width: 100%;
+      height: 65px;
+      padding: 0px;
+      margin: 0 auto;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      border: 1px solid lightgray;
+      border-radius: 8px;
+      a {
+        text-decoration: none;
+      }
+    }
+
+    .swiper-slide img {
+      margin-top: 3px;
+      display: block;
+      width: 36px;
+      height: 36px;
+      object-fit: cover;
+      margin-top: 7px;
+    }
+    .swiper-slide p {
+      font-family: var(--font-family);
+      font-size: 12px;
+      font-weight: bold;
+      display: flex;
+      margin-top: 3px;
+    }
+  }
+  .header-sup-center {
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    width: 480px;
+    height: 40px;
+    margin: 0 auto;
+    background-color: #eeeeee;
+    border-radius: 8px;
+    font-family: var(--font-family);
+    font-size: 16px;
+    font-weight: bold;
+    img {
+      margin-right: 5px;
+      width: 20px;
+      height: 20px;
+    }
+  }
+  .header-sup-bottom {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .header-sup-bottom-right {
+      column-gap: 5px;
+      .flash {
+        width: 18px;
+        height: 18px;
+      }
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: var(--font-family);
+      font-size: 14px;
+    }
+    .header-sup-bottom-left {
+      column-gap: 5px;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: var(--font-family);
+      font-size: 14px;
+      color: #0098b0;
+      .flash1 {
+        width: 18px;
+        height: 18px;
+      }
+    }
+  }
+
+}
+.active-sup {
+  background-color: #ff5e1f !important;
+}

@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: Yekan;
+    src: url(../fonts/Yekan.ttf);
+}
+:root{
+    --font-family:Yekan
+}
+
+.wrapper{
+    width: 100%;
+
+}
+&.swiper-rtl .swiper-button-next, &.swiper-rtl~.swiper-button-next, &~.swiper-button-prev, .swiper-button-next ,.swiper-button-prev{
+    width: 40px;
+    height: 40px;
+    background-color: whitesmoke;
+    border-radius: 50%;
+    svg {
+        width: 10px;
+        path {
+            fill:black;
+        }
+    }
+}
+.swiper-pagination-bullet{
+    width: 10px;
+    height: 10px;
+    background-color: black;
+}
+.swiper-pagination-bullet-active{
+    width: 30px;
+    height: 10px;
+    border-radius: 5px;
+}
